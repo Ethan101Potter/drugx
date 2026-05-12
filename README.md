@@ -21,7 +21,7 @@ This way, DrugX helps patients and clinicians avoid harmful drug combinations wh
 
 1. **Clone the Repository**:
    ```bash
-    git clone https://github.com/lisekarimi/drugx.git
+    git clone (https://github.com/Ethan101Potter/drugx.git)
     cd drugx
     ```
 
