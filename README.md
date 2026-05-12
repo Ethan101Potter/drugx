@@ -39,7 +39,7 @@ Check `.env.example` — all required environment variables are listed there.
 
 ## 📚 Documentation
 
-Detailed documentation for each component (RxNorm, DDInter, OpenFDA, PubChem, LLM, Monitoring, and testing) is [available here] (https://drugx.lisekarimi.com/docs/#/)
+Detailed documentation for each component (RxNorm, DDInter, OpenFDA, PubChem, LLM, Monitoring, and testing) is [available here]
 
 ## ▶️ Usage
 
