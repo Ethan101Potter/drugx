@@ -10,22 +10,7 @@ It works by:
 
 This way, DrugX helps patients and clinicians avoid harmful drug combinations while staying simple to use and medically reliable.
 
-## 🌐 Production Link
-[🚀 **Try the Live Demo**](https://drugx.lisekarimi.com)
 
-## 📸 Screenshots
-<img src="https://github.com/lisekarimi/drugx/blob/main/assets/img/fullpage.png?raw=true" alt="DrugX interface" width="450">
-
-## ⚙️ Pre-requisites
-**Development Tools:**
-- Python **3.11.x** (not 3.12+)
-- [uv package manager](https://docs.astral.sh/uv/getting-started/installation/)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- [Pushover](https://pushover.net) — for push notifications on failed drug lookups
-- Make:
-  - Windows: `winget install GnuWin32.Make`
-  - macOS: `brew install make`
-  - Linux: `sudo apt install make`
 
 ## 🏗️ Project Structure
 - The **backend** is built around specialized API clients (`rxnorm`, `openfda`, `ddinter`, and `pubchem`) that handle normalization, interaction lookups, and adverse event retrieval.
@@ -71,10 +56,6 @@ DrugX follows a modular, plug-and-play design:
 - **Components**: RxNorm, DDInter, OpenFDA, PubChem, LLM, and Monitoring.
 - **Extensible**: New data sources or databases can be added easily without changing the core pipeline.
 
-<img src="https://github.com/lisekarimi/drugx/blob/main/assets/img/archi.png?raw=true" alt="DrugX interface" width="450">
-
-
-👉 [Read the full architecture documentation](https://drugx.lisekarimi.com/docs/#/architecture)
 
 ## 🧪 Unit Testing
 
@@ -85,15 +66,7 @@ make test
 ```
 Other test commands are available in the Makefile.
 
-👉 [Read the full testing documentation](https://drugx.lisekarimi.com/docs/#/test)
 
-## 🛠️ Development
-
-- **Lint & Fix**: `make lint` | `make fix`
-- **Hooks**: `make install-hooks`
-- **Secrets**: Gitleaks scans for sensitive data
-- **CI/CD**: GitHub Actions runs build, lint, and tests
-- **DB**: Use a hosted PostgreSQL instance — [Neon](https://neon.tech) offers a free tier.
 
 ## 🚀 Deployment
 
